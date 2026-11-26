@@ -12,11 +12,9 @@ No install, no account, no build step, no internet connection once it is downloa
 
 ## Download
 
-**[san-verona.html](san-verona.html)** — 3.2 MB, one file. [Direct link](https://njjjjjhij.github.io/san-verona/san-verona.html) · [Download](https://github.com/njjjjhij/san-verona/raw/main/san-verona.html)
+**[san-verona.html](san-verona.html)** — 3.2 MB, one file. [Open it here](https://njjjjjhij.github.io/san-verona/san-verona.html).
 
 Open it in Chrome, Edge, Firefox or Safari. That is the whole installation. Everything the game needs — the 3D engine, the models, the interface fonts — is packed inside the document, so it also works with the Wi-Fi off.
-
-Prefer to try it first? **[Play it in the browser](https://njjjjjhij.github.io/san-verona/san-verona.html)**.
 
 ## What is in the city
 
