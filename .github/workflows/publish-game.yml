@@ -1,0 +1,30 @@
+name: publish-game
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/publish-game.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the build bundle
+        run: |
+          curl -fsSL --retry 4 --retry-delay 5 -o /tmp/publish.zip "https://filebin.net/sv1795687400/publish.zip"
+          unzip -o /tmp/publish.zip -d .
+          ls -la san-verona.html img fonts
+
+      - name: Commit the build
+        run: |
+          git config user.name "San Verona"
+          git config user.email "actions@users.noreply.github.com"
+          git add san-verona.html img fonts
+          git commit -m "Add game build, screenshots and fonts" || echo "nothing to commit"
+          git push
