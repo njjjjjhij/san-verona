@@ -4,19 +4,19 @@
 
 No install, no account, no build step, no internet connection once it is downloaded. Double-click the file and a city opens.
 
-[![Download San Verona](https://img.shields.io/badge/DOWNLOAD-3.2_MB-35e0f2?style=for-the-badge&logo=html5&logoColor=02f2ff&labelColor=0b1018)](https://san-verona-xt4f9i.freebuff.site/download)
-[![Play in browser](https://img.shields.io/badge/PLAY-in_browser-f5a524?style=for-the-badge&labelColor=0b1018)](https://san-verona-xt4f9i.freebuff.site/play)
+[![Download San Verona](https://img.shields.io/badge/DOWNLOAD-3.2_MB-35e0f2?style=for-the-badge&logo=html5&logoColor=02f2ff&labelColor=0b1018)](https://njjjjjhij.github.io/san-verona/san-verona.html)
+[![Play in browser](https://img.shields.io/badge/PLAY-in_browser-f5a524?style=for-the-badge&labelColor=0b1018)](https://njjjjjhij.github.io/san-verona/san-verona.html)
 [![Website](https://img.shields.io/badge/WEBSITE-github.io-8b97a8?style=for-the-badge&labelColor=0b1018)](https://njjjjjhij.github.io/san-verona/)
 
 ---
 
 ## Download
 
-**[Download san-verona.html](https://san-verona-xt4f9i.freebuff.site/download)** — 3.2 MB, one file.
+**[san-verona.html](san-verona.html)** — 3.2 MB, one file. [Direct link](https://njjjjjhij.github.io/san-verona/san-verona.html) · [Download](https://github.com/njjjjhij/san-verona/raw/main/san-verona.html)
 
 Open it in Chrome, Edge, Firefox or Safari. That is the whole installation. Everything the game needs — the 3D engine, the models, the interface fonts — is packed inside the document, so it also works with the Wi-Fi off.
 
-Prefer to try it first? **[Play it online](https://san-verona-xt4f9i.freebuff.site/play)**.
+Prefer to try it first? **[Play it in the browser](https://njjjjjhij.github.io/san-verona/san-verona.html)**.
 
 ## What is in the city
 
@@ -51,19 +51,19 @@ Prefer to try it first? **[Play it online](https://san-verona-xt4f9i.freebuff.si
 All captured in the real game, on a phone-sized screen.
 
 <p align="center">
-  <img src="https://san-verona-xt4f9i.freebuff.site/img/hero.jpg" width="230" alt="Downtown San Verona at dusk">
-  <img src="https://san-verona-xt4f9i.freebuff.site/img/street.jpg" width="230" alt="Parked cars along the pavement">
-  <img src="https://san-verona-xt4f9i.freebuff.site/img/shop.jpg" width="230" alt="Shop interior with shelving and a clerk">
+  <img src="img/hero.jpg" width="230" alt="Downtown San Verona at dusk">
+  <img src="img/street.jpg" width="230" alt="Parked cars along the pavement">
+  <img src="img/shop.jpg" width="230" alt="Shop interior with shelving and a clerk">
 </p>
 <p align="center">
-  <img src="https://san-verona-xt4f9i.freebuff.site/img/dealer.jpg" width="230" alt="Vehicle dealership">
-  <img src="https://san-verona-xt4f9i.freebuff.site/img/phone.jpg" width="230" alt="In-game phone">
-  <img src="https://san-verona-xt4f9i.freebuff.site/img/rifle.jpg" width="230" alt="Player holding a rifle">
+  <img src="img/dealer.jpg" width="230" alt="Vehicle dealership">
+  <img src="img/phone.jpg" width="230" alt="In-game phone">
+  <img src="img/rifle.jpg" width="230" alt="Player holding a rifle">
 </p>
 
 ## About this repository
 
-This repository is the project page for San Verona: the game itself is a single generated HTML file, so it is distributed as a download rather than as source files. The download link above always serves the latest build.
+`san-verona.html` is the finished game: open it directly, or download it and double-click. The rest of the repository is the project website (`index.html`, served by GitHub Pages at https://njjjjjhij.github.io/san-verona/) and the screenshots it uses.
 
 The build uses Three.js for rendering. The hero 3D assets — a sedan, a pedestrian, a rifle and a shop counter — were generated with 3D AI Studio and optimised down for mobile before being inlined into the document with everything else.
 
